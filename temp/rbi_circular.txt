@@ -1,0 +1,11 @@
+RBI Circular - Date: January 2024
+Subject: New KYC Guidelines for Digital Payments
+
+1. All banks must update KYC for customers doing transactions above Rs 50,000.
+2. Video KYC is now mandatory for new account openings in urban areas.
+3. Banks must complete KYC verification within 30 days of account opening.
+4. Non-compliance will result in penalty of Rs 1 lakh per violation.
+5. All payment apps must integrate with CKYC registry by March 2024.
+6. Banks must report suspicious transactions above Rs 10 lakhs to FIU immediately.
+7. Foreign remittances above $10,000 require additional documentation.
+8. All departments impacted: Retail Banking, Digital Banking, Compliance, Risk Management.

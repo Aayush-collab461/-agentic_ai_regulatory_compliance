@@ -1,0 +1,11 @@
+expense_id,employee,amount,category,date,receipt_no,description
+001,Rahul Sharma,500,Food,2024-01-01,REC123,Team lunch
+002,Rahul Sharma,500,Food,2024-01-01,REC123,Team lunch
+003,Priya Singh,15000,Travel,2024-01-02,REC124,Client visit Mumbai
+004,Amit Kumar,200,Food,2024-01-03,REC125,Coffee meeting
+005,Rahul Sharma,8000,Travel,2024-01-04,REC126,Cab to airport
+006,Neha Gupta,500,Food,2024-01-05,REC127,Team lunch
+007,Amit Kumar,200,Food,2024-01-03,REC125,Coffee meeting
+008,Priya Singh,25000,Hotel,2024-01-06,REC128,Hotel stay 5 nights
+009,Rahul Sharma,1200,Food,2024-01-07,REC129,Client dinner
+010,Neha Gupta,3000,Travel,2024-01-08,REC130,Train tickets

@@ -1,0 +1,51 @@
+expense_id,employee,amount,category,date,receipt_no,description
+1,Rahul Sharma,500,Food,2024-01-01,REC123,Team lunch
+2,Rahul Sharma,500,Food,2024-01-01,REC123,Team lunch
+3,Priya Singh,15000,Travel,2024-01-02,REC124,Client visit Mumbai
+4,Amit Kumar,200,Food,2024-01-03,REC125,Coffee meeting
+5,Rahul Sharma,8000,Travel,2024-01-04,REC126,Cab to airport
+6,Neha Gupta,500,Food,2024-01-05,REC127,Team lunch
+7,Amit Kumar,200,Food,2024-01-03,REC125,Coffee meeting
+8,Priya Singh,25000,Hotel,2024-01-06,REC128,Hotel stay 5 nights
+9,Rahul Sharma,1200,Food,2024-01-07,REC129,Client dinner
+10,Neha Gupta,3000,Travel,2024-01-08,REC130,Train tickets
+11,Arjun Verma,450,Food,2024-01-09,REC131,Breakfast meeting
+12,Arjun Verma,450,Food,2024-01-09,REC131,Breakfast meeting
+13,Sneha Patel,18000,Travel,2024-01-10,REC132,Flight to Delhi
+14,Vikram Rao,650,Food,2024-01-11,REC133,Team snacks
+15,Priya Singh,1200,Food,2024-01-12,REC134,Client lunch
+16,Rahul Sharma,45000,Hotel,2024-01-13,REC135,Luxury hotel stay
+17,Neha Gupta,250,Food,2024-01-14,REC136,Coffee with client
+18,Amit Kumar,4000,Travel,2024-01-15,REC137,Local travel
+19,Sneha Patel,35000,Hotel,2024-01-16,REC138,Conference accommodation
+20,Vikram Rao,600,Food,2024-01-17,REC139,Office lunch
+21,Rahul Sharma,99999,Misc,2024-01-18,REC140,Urgent business expense
+22,Priya Singh,1800,Food,2024-01-19,REC141,Dinner with client
+23,Amit Kumar,150,Food,2024-01-20,REC142,Tea meeting
+24,Neha Gupta,7000,Travel,2024-01-21,REC143,Taxi reimbursement
+25,Arjun Verma,300,Food,2024-01-22,,Missing receipt lunch
+26,Sneha Patel,22000,Travel,2024-01-23,REC144,Flight booking
+27,Vikram Rao,450,Food,2024-01-24,REC145,Project meeting snacks
+28,Rahul Sharma,1200,Food,2024-01-25,REC146,Client dinner
+29,Rahul Sharma,1200,Food,2024-01-25,REC146,Client dinner
+30,Amit Kumar,5000,Travel,2024-01-26,REC147,Airport transfer
+31,Neha Gupta,28000,Hotel,2024-01-27,REC148,Business hotel stay
+32,Arjun Verma,550,Food,2024-01-28,REC149,Lunch reimbursement
+33,Sneha Patel,900,Food,2024-01-29,REC150,Client refreshments
+34,Vikram Rao,12000,Travel,2024-01-30,REC151,Intercity travel
+35,Rahul Sharma,350,Food,2024-01-31,REC152,Coffee meeting
+36,Priya Singh,60000,Hotel,2024-02-01,REC153,Executive suite stay
+37,Amit Kumar,180,Food,2024-02-02,,Missing receipt coffee
+38,Neha Gupta,4500,Travel,2024-02-03,REC154,Cab reimbursement
+39,Arjun Verma,700,Food,2024-02-04,REC155,Weekend lunch
+40,Sneha Patel,950,Food,2024-02-04,REC156,Weekend dinner
+41,Vikram Rao,30000,Travel,2024-02-05,REC157,Last-minute flight booking
+42,Rahul Sharma,200000,Misc,2024-02-06,REC158,Special project expense
+43,Priya Singh,1600,Food,2024-02-07,REC159,Customer dinner
+44,Amit Kumar,150,Food,2024-02-08,REC160,Tea meeting
+45,Neha Gupta,7500,Travel,2024-02-09,REC161,Client site visit
+46,Arjun Verma,450,Food,2024-02-10,REC162,Breakfast meeting
+47,Sneha Patel,450,Food,2024-02-10,REC162,Breakfast meeting
+48,Vikram Rao,55000,Hotel,2024-02-11,REC163,Premium accommodation
+49,Rahul Sharma,1000,Food,2024-02-12,REC164,Team dinner
+50,Priya Singh,14000,Travel,2024-02-13,REC165,Regional office visit
